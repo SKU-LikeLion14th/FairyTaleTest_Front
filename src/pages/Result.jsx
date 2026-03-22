@@ -61,7 +61,9 @@ const Result = () => {
       } catch {
         window.location.href = absoluteImgUrl;
       }
-      alert("이미지를 길게 눌러 '사진 저장' 또는 '다운로드'를 선택해 주세요 😊");
+      alert(
+        "이미지를 길게 눌러 '사진 저장' 또는 '다운로드'를 선택해 주세요 😊",
+      );
       return;
     }
 
@@ -135,22 +137,19 @@ const Result = () => {
     <div className="w-full min-h-screen flex flex-col items-center justify-center text-center bg-white">
       <div className="bg-[#C2F2FF] px-6 py-4 text-center w-full mt-10">
         <p className="UhBee text-sm text-gray-600 font-semibold">
-          신데렐라 테스트 - 제작 성결대학교 멋쟁이사자처럼 13기
+          신데렐라 테스트 - 성결대학교 멋쟁이사자처럼 14기
         </p>
       </div>
       <div className="mt-2">
         <p className="text-[12px] Medium my-8">
-          안녕하세요 (꾸벅)🙇🏻‍♀️🦁 <br />
-          성결대학교 멋쟁이사자처럼 13기 운영진입니다 !<br />
-          테스트에 참여해주셔서 감사드립니다.
-          <br />
-          <br />
-          웹 하단에 동아리페스티벌 &lt;멋쟁이사자처럼 부스&gt; 에서
-          <br />
-          진행하는 이벤트 참여방법이 있으니 꼬옥!! 참여하세요 &gt;_~
-          <br />
-          <br />
-          (엄청 엄청 간단함 dd) 결과만 보고 가지 말아요 ..
+          안녕하세요 🙇🏻 <br />
+          성결대학교 멋쟁이사자처럼 14기 운영진입니다. <br />
+          테스트에 참여해주셔서 감사합니다! <br /> <br />
+          📌 상품 수령을 위해 필요한 학과 / 학번 / 이름을 아래 입력란에 작성해
+          주세요. <br />
+          작성 후 테스트 결과 화면을 보여주신 분께는 돌림판 이용권을 드립니다!{" "}
+          <br /> <br />
+          간단한 간식이 준비되어 있으니 많은 참여 부탁드립니다 💫
         </p>
       </div>
       {imgSrc ? (
@@ -161,50 +160,27 @@ const Result = () => {
       <div className="flex flex-col items-center gap-4 my-8">
         <button
           className="bg-[#2B2B2B] p-3 w-[190px] rounded-2xl text-white Medium text-[14px] cursor-pointer"
-          onClick={goStart}
-        >
+          onClick={goStart}>
           테스트 다시하기
         </button>
         <button
           className="bg-[#2B2B2B] p-3 w-[190px] rounded-2xl text-white Medium text-[14px] cursor-pointer"
-          onClick={handleKakaoShare}
-        >
+          onClick={handleKakaoShare}>
           카카오톡 공유하기
         </button>
         <button
           className="bg-[#2B2B2B] p-3 w-[190px] rounded-2xl text-white Medium text-[14px] cursor-pointer"
           onClick={handleSaveImage}
-          disabled={!imgSrc}
-        >
+          disabled={!imgSrc}>
           이미지로 저장하기
         </button>
         <button
           className="bg-[#2B2B2B] p-3 w-[190px] rounded-2xl text-white Medium text-[14px] cursor-pointer"
-          onClick={making}
-        >
+          onClick={making}>
           제작자
         </button>
       </div>
-      <div>
-        <div className="text-[12px] Medium mt-4 mb-8">
-          <p className="text-[15px] pb-7">
-            🎉 신데렐라 성격 테스트 이벤트 안내 🎉
-          </p>
-          📌 테스트 결과를 스크린샷 또는 이미지로 저장하고,
-          <br />
-          멋쟁이사자처럼 부스에 방문해 주세요!
-          <br />
-          <br />
-          👉 결과를 보여주신 분께는 꽝 없는 돌림판 1회 이용권을 드립니다.
-          <br />
-          👉 본 이벤트는 테스트 참여자에 한하여 제공됩니다.
-          <br />
-          <br />
-          📍 위치: 운동장 내 멋쟁이사자처럼 부스
-          <br />
-          많은 참여 부탁드립니다! 💫
-        </div>
-      </div>
+
       {showPresent ? (
         <Present />
       ) : (
@@ -213,8 +189,7 @@ const Result = () => {
           <div className="mt-5">
             <button
               onClick={goStart}
-              className="bg-[#2E6DFF] p-3 w-[190px] rounded-2xl text-white Medium text-[12px] cursor-pointer"
-            >
+              className="bg-[#2E6DFF] p-3 w-[190px] rounded-2xl text-white Medium text-[12px] cursor-pointer">
               테스트 하러 가기 →
             </button>
           </div>

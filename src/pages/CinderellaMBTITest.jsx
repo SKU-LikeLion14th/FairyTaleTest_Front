@@ -195,7 +195,7 @@ const CinderellaMBTITest = () => {
       {/* 헤더 */}
       <div className="bg-[#C2F2FF] px-6 py-4 text-center">
         <p className="UhBee text-sm text-gray-600 font-semibold">
-          신데렐라 테스트 - 제작 성결대학교 멋쟁이사자처럼 13기
+          신데렐라 테스트 - 성결대학교 멋쟁이사자처럼 14기
         </p>
       </div>
 

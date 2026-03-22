@@ -47,7 +47,7 @@ const Present = () => {
         <p className="text-[10px] my-4 leading-4 Light text-[#FF5B5B]">
           ⚠️ 미작성, 정보기입 오류 시 상품 수령이 불가합니다.
           <br />
-          동아리페스티벌 종료 후 입력하신 정보는 모두 폐기됩니다.
+          동아리박람회 종료 후 입력하신 정보는 모두 폐기됩니다.
         </p>
 
         <button
